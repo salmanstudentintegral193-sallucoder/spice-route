@@ -38,7 +38,7 @@ spice-route/
 No build step needed — it's a static site.
 
 ```bash
-git clone https://github.com/<your-username>/spice-route.git
+git clone https://github.com/<>/spice-route.git
 cd spice-route
 # then just open index.html in your browser, or serve it:
 python3 -m http.server 8000
