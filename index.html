@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spice Route | Restaurant</title>
+    <meta name="description" content="Spice Route — authentic Indian flavors on a modern table. Browse our menu and reserve a table.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h2>Spice Route</h2>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul id="navMenu">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#review" class="nav-link">Review</a></li>
+                <li><a href="#reserve" class="nav-link">Reserve</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="hero">
+        <h1>Authentic Flavors, Modern Table</h1>
+        <p>Experience traditional recipes crafted with fresh, local ingredients in a warm, welcoming space.</p>
+        <p class="btn"><a href="#reserve">Book a Table</a></p>
+    </div>
+    <section class="about" id="about">
+        <div class="section-heading">
+            <h2>Our Story</h2>
+        </div>
+        <div class="about-content">
+            <div class="interior-img reveal">
+                <img src="restaurant.jpg" alt="Spice Route restaurant interior">
+            </div>
+            <div class="about-info reveal">
+                <p>Spice Route began as a small family kitchen with a simple goal: bring people together through honest, flavorful food. Every dish on our menu is inspired by recipes passed down through generations, prepared fresh daily by our chefs.</p>
+            </div>
+        </div>
+    </section>
+    <section class="dishes" id="menu">
+        <div class="section-heading">
+            <h2>Our Signature Dishes</h2>
+            <div class="filter-bar" role="group" aria-label="Filter menu by diet">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="veg">Vegetarian</button>
+                <button class="filter-btn" data-filter="non-veg">Non-Veg</button>
+            </div>
+        </div>
+        <div class="dish reveal" data-category="non-veg">
+            <img src="butterchicken.jpeg" alt="Butter Chicken" loading="lazy">
+            <h3>Butter Chicken |₹320 </h3>
+            <p>Tender chicken simmered in a rich, creamy tomato gravy.</p>
+        </div>
+        <div class="dish reveal" data-category="veg">
+            <img src="paneertikka.jpeg" alt="Paneer Tikka" loading="lazy">
+            <h3>Paneer Tikka | ₹260</h3>
+            <p>Chargrilled cottage cheese marinated in smoky spices.</p>
+        </div>
+        <div class="dish reveal" data-category="non-veg">
+            <img src="biryani.jpeg" alt="Biryani" loading="lazy">
+            <h3>Biryani | ₹280</h3>
+            <p>Fragrant basmati rice layered with spiced meat and herbs.</p>
+        </div>
+        <div class="dish reveal" data-category="veg"><img src="tandoorimushroom.jpeg" alt="tandoorimushroom.jpeg" loading="lazy"><h3>Tandoori Mushroom | &#8377;240</h3><p>Juicy mushrooms roasted in a bright tandoori marinade.</p></div>
+        <div class="dish reveal" data-category="non-veg"><img src="chickentikka.jpeg" alt="Chicken tikka masala" loading="lazy"><h3>Chicken Tikka Masala | &#8377;340</h3><p>Charred chicken in a warmly spiced tomato curry.</p></div>
+        <div class="dish reveal" data-category="veg"><img src="palakpaneer.jpeg" alt="Palak paneer" loading="lazy"><h3>Palak Paneer | &#8377;260</h3><p>Soft paneer in a silky, slow-cooked spinach sauce.</p></div>
+        <div class="dish reveal" data-category="veg"><img src="pulao.jpeg" alt="Vegetable pulao" loading="lazy"><h3>Vegetable Pulao | &#8377;220</h3><p>Seasonal vegetables and aromatic basmati rice.</p></div>
+        <div class="dish reveal" data-category="non-veg"><img src="roganjosh.jpeg" alt="Lamb rogan josh" loading="lazy"><h3>Lamb Rogan Josh | &#8377;390</h3><p>Slow-braised lamb with Kashmiri chilli and fragrant spices.</p></div>
+        <div class="dish reveal" data-category="veg"><img src="dal.jpeg" alt="Dal makhani" loading="lazy"><h3>Dal Makhani | &#8377;210</h3><p>Black lentils simmered overnight for a deep, creamy finish.</p></div>
+        <div class="dish reveal" data-category="non-veg"><img src="hyedrabadi.jpeg" alt="Hyderabadi biryani" loading="lazy"><h3>Hyderabadi Biryani | &#8377;350</h3><p>Classic dum-cooked rice with tender chicken and mint.</p></div>
+        <div class="dish reveal" data-category="non-veg"><img src="fishcurry.jpeg" alt="Fish curry" loading="lazy"><h3>Coastal Fish Curry | &#8377;380</h3><p>Fresh fish in a tangy coconut and tamarind curry.</p></div>
+        <div class="dish reveal" data-category="veg"><img src="garlicnaan.jpeg" alt="Garlic naan" loading="lazy"><h3>Garlic Naan | &#8377;70</h3><p>Hand-stretched flatbread with butter and roasted garlic.</p></div>
+        <div class="dish reveal" data-category="veg"><img src="gulabjamun.jpeg" alt="Gulab jamun" loading="lazy"><h3>Gulab Jamun | &#8377;120</h3><p>Warm milk dumplings served in rose-cardamom syrup.</p></div>
+        <p class="no-results" id="noResults" hidden>No dishes match this filter.</p>
+    </section>
+    <section class="feedback" id="review">
+        <h2>What Our Guests Say</h2>
+        <div class="feed reveal"><p>"Best butter chicken I've had in the city. The ambience is lovely too!"</p>
+        <h4 class="rev-name">— Ayesha K.</h4></div>
+        <div class="feed reveal"><p>"Great service and the biryani is worth every rupee."</p>
+        <h4 class="rev-name">— Rohit S.</h4></div>
+        <div class="feed reveal"><p>"A cozy place with authentic flavors. Highly recommended."</p>
+        <h4 class="rev-name">
+         — Priya M.   
+        </h4></div>
+
+    </section>
+    <section class="book-table" id="reserve">
+        <h2>Reserve Your Table</h2>
+        <p>Call us at +91 87070 85479 or email reservations@spiceroute.com</p>
+        <a href="tel:+918707085479" class="btn-solid">Call Now</a>
+
+        <form id="reservationForm" class="reservation-form" data-form-endpoint="https://formspree.io/f/xgaeejgq" novalidate>
+            <input type="hidden" name="_subject" value="New Spice Route reservation request">
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="resName">Name</label>
+                    <input type="text" id="resName" name="name" placeholder="Your full name" required>
+                    <span class="error-msg" data-error-for="resName"></span>
+                </div>
+                <div class="form-group">
+                    <label for="resPhone">Phone</label>
+                    <input type="tel" id="resPhone" name="phone" placeholder="10-digit mobile number" required>
+                    <span class="error-msg" data-error-for="resPhone"></span>
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="resDate">Date</label>
+                    <input type="date" id="resDate" name="date" required>
+                    <span class="error-msg" data-error-for="resDate"></span>
+                </div>
+                <div class="form-group">
+                    <label for="resTime">Time</label>
+                    <input type="time" id="resTime" name="time" required>
+                    <span class="error-msg" data-error-for="resTime"></span>
+                </div>
+                <div class="form-group">
+                    <label for="resGuests">Guests</label>
+                    <select id="resGuests" name="guests" required>
+                        <option value="">Select</option>
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                        <option>4</option>
+                        <option>5</option>
+                        <option>6+</option>
+                    </select>
+                    <span class="error-msg" data-error-for="resGuests"></span>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="resNotes">Special Requests <span class="optional">(optional)</span></label>
+                <textarea id="resNotes" name="notes" rows="3" placeholder="Allergies, occasion, seating preference..."></textarea>
+            </div>
+            <button type="submit" class="btn-solid">Request Reservation</button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+    </section>
+    <section class="hours">
+        <div>
+            <p class="eyebrow">Plan your visit</p>
+            <h2>Open Every Day</h2>
+        </div>
+        <div class="hours-card">
+            <span>Monday – Sunday</span>
+            <strong>10:00 AM – 12:00 PM</strong>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; <span id="currentYear">2026</span> Spice Route Restaurant. Built for practice while learning web development. </p>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
